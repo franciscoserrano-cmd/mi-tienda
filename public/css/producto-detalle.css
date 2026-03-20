@@ -1,0 +1,35 @@
+.producto-detalle-container{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.imagen-producto-detalle-container,
+.detalle-producto-detalle-container{
+    flex: 1 1 300px;
+    box-sizing: border-box;
+}
+
+.detalle-producto-detalle-container{
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.imagen-producto-detalle-container{
+    padding: 30px;
+    height: 500px;
+    width: 400px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+#producto-img{
+    padding: 30px;
+    height: 400px;
+    width: 400px;
+    border-radius: 10px;
+    object-fit: contain;
+}

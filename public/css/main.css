@@ -1,0 +1,46 @@
+*{
+    text-decoration: none;
+    list-style: none;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-top: 150px;
+}
+
+h1, h2, h3, .navbar, .producto-card h3 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.body-container{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    padding: 2rem;
+}
+
+hr{
+    width: 100%;
+}
+
+.footer{
+    display: flex;
+}
+
+.column-left{
+    flex-direction: column;
+    margin-right: 100px;
+}
+
+.column-right{
+    flex-direction: column;
+}
+
+
+

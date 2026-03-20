@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/productos.css">
+    <link rel="stylesheet" href="css/carrito.css">
+</head>
+<body>
+    <div class="body-container">
+        <div class="navbar-inicio-container">
+            <nav class="navbar-logo">
+                <div class="buscar-container">
+                <input class="buscar-input" type="text" placeholder="Buscar" id="buscarInput">
+                <button id="buscarBtn">🔍</button>
+                </div>
+
+                <div class="carrito-img-container"><a href="carrito.html"><img class="carrito-img-menu" src="img/carrito.png" alt="logo"></a></div>
+            </nav>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="categoria.html?cat=Televisores">Televisores</a></li>
+                    <li><a href="categoria.html?cat=Smartphones">Smartphones</a></li>
+                    <li><a href="categoria.html?cat=Gamer">Gamer</a></li>
+                    <li><a href="categoria.html?cat=Audio">Audio</a></li>
+                    <li><a href="categoria.html?cat=Perifericos">Periféricos</a></li>
+                </ul>
+            </nav>
+        </div>
+            <main>
+                <h1>Tu carro</h1>
+                    <ul id="carrito"></ul>
+                    <h3 id="total"></h3>
+                    <button id="checkout">Pagar</button>
+                </div>
+
+            </main>
+
+        <hr>
+
+        <div class="footer">
+            <div class="column-left">
+                <a href="politicas.html"><p>Politicas de Privacidad</p></a>
+                <a href="terminos.html"><p>Terminos y condiciones</p></a>
+            </div>
+            <div class="column-right">
+                <a href="somos.html"><p>Quienes Somos</p></a>
+                <a href="contacto.html"><p>Contacto</p></a>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/index.js"></script>
+    <script type="module" src="/js/busqueda.js"></script>
+    <script type="module" src="/js/carrito-page.js"></script>
+    <script type="module" src="/js/checkout.js"></script>
+
+</body>
+</html>

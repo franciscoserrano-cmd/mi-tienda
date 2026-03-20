@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto</title>
+
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/galeria.css">
+    <link rel="stylesheet" href="css/producto-detalle.css">
+</head>
+<body>
+    <div class="navbar-inicio-container">
+            <nav class="navbar-logo">
+                <div class="buscar-container">
+                <input class="buscar-input" type="text" placeholder="Buscar" id="buscarInput">
+                <button id="buscarBtn">🔍</button>
+                </div>
+
+                <div class="carrito-img-container"><a href="carrito.html"><img class="carrito-img-menu" src="img/carrito.png" alt="logo"></a></div>
+            </nav>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="categoria.html?cat=Televisores">Televisores</a></li>
+                    <li><a href="categoria.html?cat=Smartphones">Smartphones</a></li>
+                    <li><a href="categoria.html?cat=Gamer">Gamer</a></li>
+                    <li><a href="categoria.html?cat=Audio">Audio</a></li>
+                    <li><a href="categoria.html?cat=Perifericos">Periféricos</a></li>
+                </ul>
+            </nav>
+        </div>
+    <div class="producto-detalle-container">
+        <div class="imagen-producto-detalle-container">
+            <img id="producto-img" src="" alt="">
+        </div>
+        <div class="detalle-producto-detalle-container">
+            <h1 id="producto-nombre"></h1>
+            <hr>
+            <p id="producto-descripcion"></p>
+            <p id="producto-precio"></p>
+            <button id="btn-agregar">Agregar al carrito</button>
+        </div>
+    </div>
+    <br><br>
+
+        <hr>
+        <div class="footer">
+            <div class="column-left">
+                <a href="politicas.html"><p>Politicas de Privacidad</p></a>
+                <a href="terminos.html"><p>Terminos y condiciones</p></a>
+            </div>
+            <div class="column-right">
+                <a href="somos.html"><p>Quienes Somos</p></a>
+                <a href="contacto.html"><p>Contacto</p></a>
+            </div>
+        </div>
+
+
+        <script type="module" src="js/producto-detalle.js"></script>
+
+        
+</body>
+</html>

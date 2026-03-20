@@ -1,0 +1,99 @@
+.navbar-inicio-container{
+    background-color: #0a192f;    
+    position: fixed;    
+    align-items:baseline;
+    justify-items: baseline;
+    padding-left: 100px;
+    width: 100%;
+    flex-direction: column;
+    z-index: 1;
+    left: 0;
+    right: 0;
+    top: 0;
+}
+
+.navbar-logo{
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.logo-img-container{
+    margin-right: 50px;
+}
+
+.carrito-img-container{
+    margin-left: 390px;
+}
+
+.carrito-img-menu{
+    width: 30px;
+    height: 30px;
+    padding: 1px 1px;
+    margin-left: -150px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+.buscar-input{
+    width: 500px;
+    height: 30px;
+}
+
+.buscar-container{
+    margin-top: 20px;
+
+}
+
+#buscarBtn{
+    height: 34px;
+
+}
+
+.navbar{
+    display: block;
+    font-size: small;
+    height: 30px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #ccd6f6;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:visited {
+    color: #ccd6f6;
+}
+
+.navbar ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #ffffff;
+    transition: width 0.3s ease;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+.navbar ul li a:hover {
+    color: #64ffda;
+}
+
+.navbar li{
+    float: left;
+    margin-right: 50px;
+}
