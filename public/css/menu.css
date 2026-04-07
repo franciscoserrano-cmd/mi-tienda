@@ -33,6 +33,8 @@
 }
 .buscar-input{
     width: 100%;
+    min-width: 200px;
+    max-width: 500px;
 }
 
 .buscar-container{
@@ -43,7 +45,6 @@
 
 #buscarBtn{
     height: 34px;
-
 }
 
 .navbar{
@@ -122,10 +123,22 @@
     .navbar .categoria-toggle {
         display: flex;
         cursor: pointer;
-        font-weight: 500;
+        background-color: #0a192f;
+        color: #ccd6f6;
+        justify-content: flex-start;
     }
 
     .navbar.active ul {
         display: flex;
+    }
+
+    .navbar-inicio-container{
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+
+    .carrito-img-container{
+        margin-left: 200px;
     }
 }

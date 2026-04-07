@@ -19,7 +19,6 @@ const __dirname = path.dirname(__filename);
 app.use(cors());
 app.use(express.static(path.join(__dirname, 'public')));
 
-// Webhook de Stripe: debe ir antes de express.json()
 app.post('/webhook', bodyParser.raw({ type: 'application/json' }), async (req, res) => {
   const sig = req.headers['stripe-signature'];
 
